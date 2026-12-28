@@ -1,0 +1,5 @@
+# Lively Apps GmbH - marketplace Bug Bounty Program (Bugcrowd)
+# https://bugcrowd.com/engagements/lively-apps
+
+2026-12-28 21:06 | NEW ASSET | website | https://marketplace.atlassian.com/apps/1217917/page-branching-agile-editing-merging-for-confluence?hosting=cloud&tab=overview | bounty
+2026-12-28 21:06 | NEW ASSET | website | https://marketplace.atlassian.com/apps/1218275/diary-team-journal-for-confluence?hosting=cloud&tab=overview | bounty
