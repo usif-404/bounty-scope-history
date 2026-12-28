@@ -1,0 +1,4 @@
+# Mars (HackerOne)
+# https://hackerone.com/mars
+
+2026-12-28 15:34 | NEW ASSET | WILDCARD | *.marschina.com | no bounty

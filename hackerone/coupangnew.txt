@@ -1,0 +1,7 @@
+# Coupang (HackerOne)
+# https://hackerone.com/coupang
+
+2026-12-28 15:34 | NEW ASSET | APPLE_STORE_APP_ID | Rocket Pay (iOS) | bounty
+2026-12-28 15:34 | NEW ASSET | GOOGLE_PLAY_APP_ID | Rocket Pay (Android) | bounty
+2026-12-28 15:34 | NEW ASSET | URL | rocket.coupangpay.com | bounty
+2026-12-28 15:34 | NEW ASSET | URL | spnv-app-gateway.coupangpay.com | bounty

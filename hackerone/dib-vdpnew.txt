@@ -1,0 +1,5 @@
+# DIB-VDP (HackerOne)
+# https://hackerone.com/dib-vdp
+
+2026-12-28 15:34 | NEW ASSET | URL | https://remote.colsa.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | https://view.colsa.com | no bounty

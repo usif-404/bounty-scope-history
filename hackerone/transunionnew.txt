@@ -1,0 +1,5 @@
+# TransUnion LLC (HackerOne)
+# https://hackerone.com/transunion
+
+2026-12-28 15:34 | NEW ASSET | URL | dv.transunion.co.uk | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | iovation.com | no bounty

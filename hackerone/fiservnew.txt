@@ -1,0 +1,33 @@
+# Fiserv (HackerOne)
+# https://hackerone.com/fiserv
+
+2026-12-28 15:34 | NEW ASSET | URL | cat.api.ipg-online.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | cat.gp.api.fiservapps.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | cert.api.ipg-online.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-cert.apac.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-cert.emea.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-cert.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-cert.fiservapps.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-cert.latam.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-dev.emea.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-dev.latam.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-int.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-qa.emea.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-qa.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-qa.latam.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-test.emea.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-test.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | connect-test.latam.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | dev.api.ipg-online.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | dime-temp.olbanking.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | dollarbank2.architect-cert.fiservapps.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | mechanicsbank-temp.olbanking.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | prod.gp.api.fiservapps.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | qa.api.ipg-online.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | qa.apigee.fiservapps.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | test.api.ipg-online.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | test.apigee.fiservapps.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | ucom-dev.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | ucom-qa.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | ucom-uat.fiservapis.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | ws-connect-test.fiservapis.com | no bounty

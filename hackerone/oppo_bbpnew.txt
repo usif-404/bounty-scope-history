@@ -1,0 +1,109 @@
+# OPPO (HackerOne)
+# https://hackerone.com/oppo_bbp
+
+2026-12-28 15:34 | NEW ASSET | HARDWARE | F29 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | F29 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | F31 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | F31 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | F31 Pro+ 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | F33 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | F33 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | F35 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | F35 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find N2 Flip | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find N3 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find N3 Flip | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find N5 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find N6 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find X10 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find X10 Pro Max | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find X8 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find X8 Pro | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find X9 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find X9 Pro | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find X9 Ultra | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Find X9s | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus 11 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus 12 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus 12R | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus 13 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus 13R | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus 13s | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus 15 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus 15R | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus N6 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus N6 Lite | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus N6x | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus Nord 4 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus Nord 5 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus Nord 6 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus Nord CE5 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus Nord CE6 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus Nord CE6 Lite | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | OnePlus Open | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno12 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno12 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno13 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno13 A | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno13 F | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno13 F 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno13 FS 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno13 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno14 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno14 F 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno14 FS 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno14 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno15 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno15 A | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno15 F 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno15 FS 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno15 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno15 Pro Max 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno15 Pro Mini 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno15c 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno16 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno16 F 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno16 FS 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno16 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | Reno16c 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 14 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 14 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 14 Pro+ 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 14T 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 14x 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 15T 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 15x 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 16 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 16 Lite 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 16 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 16 Pro+ 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 16T 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme 16x 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme GT 6 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme GT 6T | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme GT 7 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme GT 7 Pro | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme GT 7T | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme GT 8 Pro | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme NARZO 100x 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme NARZO 80 Lite | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme NARZO 80 Lite 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme NARZO 80 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme NARZO 80x 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme NARZO 90 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme NARZO 90x 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme NARZO Power 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme Note 70T | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme Note 70s | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme Note 80 | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme Note 80s | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme P3 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme P3 Lite | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme P3 Pro 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme P3 Ultra 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme P3x 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme P4 Lite | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme P4 Power 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme P4R 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme P4s 5G | bounty
+2026-12-28 15:34 | NEW ASSET | HARDWARE | realme P4x 5G | bounty

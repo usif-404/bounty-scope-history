@@ -1,0 +1,8 @@
+# CBRE (HackerOne)
+# https://hackerone.com/cbre
+
+2026-12-28 15:34 | NEW ASSET | URL | api.cbrehost.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | app.cbrehost.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | cbrehost.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | hivetest.turntown.com | no bounty
+2026-12-28 15:34 | NEW ASSET | URL | hostportal.cbrehost.com | no bounty
