@@ -9,7 +9,7 @@
    "asset": "https://remote.colsa.com",
    "type": "URL",
    "bounty": false,
-   "priority": null,
+   "priority": "dead",
    "report": "recon/hackerone/dib-vdp.json",
    "program_url": "https://hackerone.com/dib-vdp"
   },
@@ -21,7 +21,7 @@
    "asset": "https://view.colsa.com",
    "type": "URL",
    "bounty": false,
-   "priority": null,
+   "priority": "dead",
    "report": "recon/hackerone/dib-vdp.json",
    "program_url": "https://hackerone.com/dib-vdp"
   },

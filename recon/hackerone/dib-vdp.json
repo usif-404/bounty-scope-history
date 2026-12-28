@@ -8,7 +8,12 @@
     "/"
    ],
    "paths_note": "Not checked: read the program rules and do it by hand",
-   "time": "2026-12-28T22:05:48+00:00"
+   "time": "2026-12-28T22:05:48+00:00",
+   "bounty": false,
+   "level": "dead",
+   "why": [
+    "No answer (timeout)"
+   ]
   },
   "URL|https://view.colsa.com": {
    "asset": "https://view.colsa.com",
@@ -18,7 +23,12 @@
     "/"
    ],
    "paths_note": "Not checked: read the program rules and do it by hand",
-   "time": "2026-12-28T22:05:42+00:00"
+   "time": "2026-12-28T22:05:42+00:00",
+   "bounty": false,
+   "level": "dead",
+   "why": [
+    "No answer (timeout)"
+   ]
   }
  },
  "program": "DIB-VDP",

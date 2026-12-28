@@ -7,7 +7,7 @@ Program: https://hackerone.com/dib-vdp
 
 ## `https://remote.colsa.com`
 
-- Priority: Unknown
+- Priority: Not reachable (`No answer (timeout)`)
 - Bounty: no
 - First seen: 2026-12-28T22:05:48+00:00
 - Common paths: `Not checked: read the program rules and do it by hand`
@@ -18,7 +18,7 @@ Program: https://hackerone.com/dib-vdp
 
 ## `https://view.colsa.com`
 
-- Priority: Unknown
+- Priority: Not reachable (`No answer (timeout)`)
 - Bounty: no
 - First seen: 2026-12-28T22:05:42+00:00
 - Common paths: `Not checked: read the program rules and do it by hand`
