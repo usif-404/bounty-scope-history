@@ -4,5 +4,6 @@ New bug bounty programs and scope, one file per program, added automatically at 
 
 - `hackerone/<program>new.txt`
 - `bugcrowd/<program>new.txt`
+- `yeswehack/<program>new.txt`
 
 Each line: `date time | change | type | asset | bounty`. Always check the program page before testing.
