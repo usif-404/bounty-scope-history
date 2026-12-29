@@ -74,7 +74,8 @@
     "/pipeline-test-drive",
     "/platform/"
    ],
-   "paths_note": "Not checked: read the program rules and do it by hand"
+   "paths_note": "Not checked: read the program rules and do it by hand",
+   "first_listed": "2025-09-30"
   },
   "URL|onum-labs.com": {
    "asset": "onum-labs.com",
@@ -87,7 +88,8 @@
    ],
    "time": "2026-12-28T22:04:47+00:00",
    "old_urls": [],
-   "paths_note": "Not checked: read the program rules and do it by hand"
+   "paths_note": "Not checked: read the program rules and do it by hand",
+   "first_listed": "2025-09-30"
   }
  },
  "program": "Crowdstrike",

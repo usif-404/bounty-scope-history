@@ -9,7 +9,8 @@ Program: https://hackerone.com/crowdstrike
 
 - Priority: Low priority (`Redirects to www.crowdstrike.com`)
 - Bounty: yes
-- First seen: 2026-12-28T22:04:49+00:00
+- Noticed by the tracker: 2026-12-28T22:04:49+00:00
+- Old asset: first listed on the platform `2025-09-30`, so others may have tested it
 - Status: `308`
 - Opens: `https://onum.com`
 - Common paths: `Not checked: read the program rules and do it by hand`
@@ -81,5 +82,6 @@ Program: https://hackerone.com/crowdstrike
 
 - Priority: Not reachable (`Name does not resolve`)
 - Bounty: yes
-- First seen: 2026-12-28T22:04:47+00:00
+- Noticed by the tracker: 2026-12-28T22:04:47+00:00
+- Old asset: first listed on the platform `2025-09-30`, so others may have tested it
 - Common paths: `Not checked: read the program rules and do it by hand`

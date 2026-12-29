@@ -11,7 +11,8 @@
    "bounty": false,
    "priority": "hand",
    "report": "recon/hackerone/henkel_vdp.json",
-   "program_url": "https://hackerone.com/henkel_vdp"
+   "program_url": "https://hackerone.com/henkel_vdp",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:05:48+00:00",
@@ -23,7 +24,8 @@
    "bounty": false,
    "priority": "dead",
    "report": "recon/hackerone/dib-vdp.json",
-   "program_url": "https://hackerone.com/dib-vdp"
+   "program_url": "https://hackerone.com/dib-vdp",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:05:42+00:00",
@@ -35,7 +37,8 @@
    "bounty": false,
    "priority": "dead",
    "report": "recon/hackerone/dib-vdp.json",
-   "program_url": "https://hackerone.com/dib-vdp"
+   "program_url": "https://hackerone.com/dib-vdp",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:05:13+00:00",
@@ -47,7 +50,8 @@
    "bounty": false,
    "priority": "live",
    "report": "recon/hackerone/cbre.json",
-   "program_url": "https://hackerone.com/cbre"
+   "program_url": "https://hackerone.com/cbre",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:05:06+00:00",
@@ -59,7 +63,8 @@
    "bounty": false,
    "priority": "low",
    "report": "recon/hackerone/cbre.json",
-   "program_url": "https://hackerone.com/cbre"
+   "program_url": "https://hackerone.com/cbre",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:05:02+00:00",
@@ -71,7 +76,8 @@
    "bounty": false,
    "priority": "live",
    "report": "recon/hackerone/cbre.json",
-   "program_url": "https://hackerone.com/cbre"
+   "program_url": "https://hackerone.com/cbre",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:04:55+00:00",
@@ -83,7 +89,8 @@
    "bounty": false,
    "priority": "low",
    "report": "recon/hackerone/cbre.json",
-   "program_url": "https://hackerone.com/cbre"
+   "program_url": "https://hackerone.com/cbre",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:04:49+00:00",
@@ -95,7 +102,8 @@
    "bounty": true,
    "priority": "low",
    "report": "recon/hackerone/crowdstrike.json",
-   "program_url": "https://hackerone.com/crowdstrike"
+   "program_url": "https://hackerone.com/crowdstrike",
+   "first_listed": "2025-09-30"
   },
   {
    "first_seen": "2026-12-28T22:04:49+00:00",
@@ -107,7 +115,8 @@
    "bounty": true,
    "priority": "hand",
    "report": "recon/hackerone/coupang.json",
-   "program_url": "https://hackerone.com/coupang"
+   "program_url": "https://hackerone.com/coupang",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:04:49+00:00",
@@ -119,7 +128,8 @@
    "bounty": true,
    "priority": "hand",
    "report": "recon/hackerone/coupang.json",
-   "program_url": "https://hackerone.com/coupang"
+   "program_url": "https://hackerone.com/coupang",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:04:49+00:00",
@@ -131,7 +141,8 @@
    "bounty": false,
    "priority": "hand",
    "report": "recon/hackerone/john-deere.json",
-   "program_url": "https://hackerone.com/john-deere"
+   "program_url": "https://hackerone.com/john-deere",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:04:49+00:00",
@@ -143,7 +154,8 @@
    "bounty": false,
    "priority": "hand",
    "report": "recon/hackerone/john-deere.json",
-   "program_url": "https://hackerone.com/john-deere"
+   "program_url": "https://hackerone.com/john-deere",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:04:47+00:00",
@@ -155,7 +167,8 @@
    "bounty": true,
    "priority": "dead",
    "report": "recon/hackerone/crowdstrike.json",
-   "program_url": "https://hackerone.com/crowdstrike"
+   "program_url": "https://hackerone.com/crowdstrike",
+   "first_listed": "2025-09-30"
   },
   {
    "first_seen": "2026-12-28T22:04:45+00:00",
@@ -167,7 +180,8 @@
    "bounty": true,
    "priority": "hand",
    "report": "recon/bugcrowd/lively-apps.json",
-   "program_url": "https://bugcrowd.com/engagements/lively-apps"
+   "program_url": "https://bugcrowd.com/engagements/lively-apps",
+   "first_listed": null
   },
   {
    "first_seen": "2026-12-28T22:04:45+00:00",
@@ -179,7 +193,8 @@
    "bounty": true,
    "priority": "hand",
    "report": "recon/bugcrowd/lively-apps.json",
-   "program_url": "https://bugcrowd.com/engagements/lively-apps"
+   "program_url": "https://bugcrowd.com/engagements/lively-apps",
+   "first_listed": null
   }
  ]
 }
