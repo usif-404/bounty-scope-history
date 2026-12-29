@@ -15,7 +15,7 @@
   },
   {
    "first_seen": "2026-12-28T22:05:48+00:00",
-   "updated": "2026-12-28T22:05:48+00:00",
+   "updated": "2026-12-28T22:05:57+00:00",
    "program": "DIB-VDP",
    "platform": "HackerOne",
    "asset": "https://remote.colsa.com",
@@ -147,7 +147,7 @@
   },
   {
    "first_seen": "2026-12-28T22:04:47+00:00",
-   "updated": "2026-12-28T22:04:42+00:00",
+   "updated": "2026-12-28T22:04:47+00:00",
    "program": "Crowdstrike",
    "platform": "HackerOne",
    "asset": "onum-labs.com",
@@ -159,7 +159,7 @@
   },
   {
    "first_seen": "2026-12-28T22:04:45+00:00",
-   "updated": "2026-12-28T22:04:30+00:00",
+   "updated": "2026-12-28T22:04:45+00:00",
    "program": "Lively Apps GmbH - marketplace Bug Bounty Program",
    "platform": "Bugcrowd",
    "asset": "https://marketplace.atlassian.com/apps/1217917/page-branching-agile-editing-merging-for-confluence?hosting=cloud&tab=overview",
@@ -171,7 +171,7 @@
   },
   {
    "first_seen": "2026-12-28T22:04:45+00:00",
-   "updated": "2026-12-28T22:04:35+00:00",
+   "updated": "2026-12-28T22:04:45+00:00",
    "program": "Lively Apps GmbH - marketplace Bug Bounty Program",
    "platform": "Bugcrowd",
    "asset": "https://marketplace.atlassian.com/apps/1218275/diary-team-journal-for-confluence?hosting=cloud&tab=overview",
