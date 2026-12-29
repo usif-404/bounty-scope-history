@@ -1,0 +1,4 @@
+# Dropbox Bug Bounty (Intigriti)
+# https://app.intigriti.com/programs/dropbox/dropbox/detail
+
+2026-12-29 15:06 | UPDATE | Submissions are open again
