@@ -1,0 +1,4 @@
+# NVIDIA Public Bug Bounty (Intigriti)
+# https://app.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail
+
+2026-12-29 21:07 | UPDATE | Submissions are open again
