@@ -14,3 +14,8 @@ Program: https://hackerone.com/basecamp
 - Opens: `https://mcp.basecamp.com`
 - Title: `Connect Basecamp to your AI app`
 - Technology: `Cloudflare`
+- Common paths: `Not checked: read the program rules and do it by hand`
+
+### Old URLs (Wayback Machine): 1
+
+- `/mcp`

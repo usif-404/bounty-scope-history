@@ -15,7 +15,11 @@
    "technology": [
     "Cloudflare"
    ],
-   "time": "2026-12-29T19:08:00+00:00"
+   "time": "2026-12-29T19:08:07+00:00",
+   "old_urls": [
+    "/mcp"
+   ],
+   "paths_note": "Not checked: read the program rules and do it by hand"
   }
  },
  "program": "Basecamp",
