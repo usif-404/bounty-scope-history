@@ -1,0 +1,4 @@
+# Henkel (HackerOne)
+# https://hackerone.com/henkel_vdp
+
+2026-12-29 09:06 | NEW ASSET | WILDCARD | *.the-academyofhair.com | no bounty
