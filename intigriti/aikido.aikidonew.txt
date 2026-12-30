@@ -1,0 +1,5 @@
+# Aikido Security: Bug Bounty Program (Intigriti)
+# https://app.intigriti.com/programs/aikido/aikido/detail
+
+2026-12-30 09:06 | NEW ASSET | Other | Aikido Broker | bounty
+2026-12-30 09:06 | NEW ASSET | Other | Aikido Device Protection | bounty
