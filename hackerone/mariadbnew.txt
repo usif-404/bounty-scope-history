@@ -1,0 +1,4 @@
+# MariaDB (HackerOne)
+# https://hackerone.com/mariadb
+
+2026-12-30 21:06 | UPDATE | Submissions are open again
