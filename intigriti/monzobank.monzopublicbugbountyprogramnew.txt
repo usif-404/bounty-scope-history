@@ -1,0 +1,4 @@
+# Monzo Public Bug Bounty Program (Intigriti)
+# https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail
+
+2026-12-30 15:06 | UPDATE | Submissions are open again
