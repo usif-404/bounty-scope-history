@@ -1,0 +1,10 @@
+# d-you App & German EUDI Wallet Ecosystem (HackerOne)
+# https://hackerone.com/common_codes
+
+2027-01-02 21:06 | NEW ASSET | API | https://wallet-backend.apps.eudiw.gov.de/v1/mdvm | bounty
+2027-01-02 21:06 | NEW ASSET | API | https://wallet-backend.apps.eudiw.gov.de/v1/pns | bounty
+2027-01-02 21:06 | NEW ASSET | API | https://wallet-backend.apps.eudiw.gov.de/v1/rwsca | bounty
+2027-01-02 21:06 | NEW ASSET | API | https://wallet-backend.apps.eudiw.gov.de/v1/status-lists | bounty
+2027-01-02 21:06 | NEW ASSET | API | https://wallet-backend.apps.eudiw.gov.de/v1/wpb | bounty
+2027-01-02 21:06 | NEW ASSET | APPLE_STORE_APP_ID | codes.common.dyou.prod | bounty
+2027-01-02 21:06 | NEW ASSET | GOOGLE_PLAY_APP_ID | codes.common.dyou.prod | bounty
