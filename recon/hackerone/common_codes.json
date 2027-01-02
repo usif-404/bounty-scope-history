@@ -13,7 +13,9 @@
    "opens": "https://wallet-backend.apps.eudiw.gov.de/v1/wpb",
    "title": "",
    "technology": [],
-   "time": "2027-01-02T19:07:15+00:00"
+   "time": "2027-01-02T19:07:53+00:00",
+   "old_urls": [],
+   "paths_note": "Not checked: read the program rules and do it by hand"
   },
   "API|https://wallet-backend.apps.eudiw.gov.de/v1/status-lists": {
    "asset": "https://wallet-backend.apps.eudiw.gov.de/v1/status-lists",
@@ -28,7 +30,9 @@
    "opens": "https://wallet-backend.apps.eudiw.gov.de/v1/status-lists",
    "title": "",
    "technology": [],
-   "time": "2027-01-02T19:07:11+00:00"
+   "time": "2027-01-02T19:07:46+00:00",
+   "old_urls": [],
+   "paths_note": "Not checked: read the program rules and do it by hand"
   },
   "API|https://wallet-backend.apps.eudiw.gov.de/v1/rwsca": {
    "asset": "https://wallet-backend.apps.eudiw.gov.de/v1/rwsca",
@@ -43,7 +47,9 @@
    "opens": "https://wallet-backend.apps.eudiw.gov.de/v1/rwsca",
    "title": "",
    "technology": [],
-   "time": "2027-01-02T19:07:06+00:00"
+   "time": "2027-01-02T19:07:39+00:00",
+   "old_urls": [],
+   "paths_note": "Not checked: read the program rules and do it by hand"
   },
   "API|https://wallet-backend.apps.eudiw.gov.de/v1/pns": {
    "asset": "https://wallet-backend.apps.eudiw.gov.de/v1/pns",
@@ -58,7 +64,9 @@
    "opens": "https://wallet-backend.apps.eudiw.gov.de/v1/pns",
    "title": "",
    "technology": [],
-   "time": "2027-01-02T19:07:02+00:00"
+   "time": "2027-01-02T19:07:31+00:00",
+   "old_urls": [],
+   "paths_note": "Not checked: read the program rules and do it by hand"
   },
   "API|https://wallet-backend.apps.eudiw.gov.de/v1/mdvm": {
    "asset": "https://wallet-backend.apps.eudiw.gov.de/v1/mdvm",
@@ -73,7 +81,9 @@
    "opens": "https://wallet-backend.apps.eudiw.gov.de/v1/mdvm",
    "title": "",
    "technology": [],
-   "time": "2027-01-02T19:06:58+00:00"
+   "time": "2027-01-02T19:07:24+00:00",
+   "old_urls": [],
+   "paths_note": "Not checked: read the program rules and do it by hand"
   }
  },
  "program": "d-you App & German EUDI Wallet Ecosystem",

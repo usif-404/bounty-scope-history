@@ -12,6 +12,7 @@ Program: https://hackerone.com/common_codes
 - Noticed by the tracker: 2027-01-02T19:07:15+00:00
 - Status: `404`
 - Opens: `https://wallet-backend.apps.eudiw.gov.de/v1/wpb`
+- Common paths: `Not checked: read the program rules and do it by hand`
 
 ## `https://wallet-backend.apps.eudiw.gov.de/v1/status-lists`
 
@@ -20,6 +21,7 @@ Program: https://hackerone.com/common_codes
 - Noticed by the tracker: 2027-01-02T19:07:11+00:00
 - Status: `404`
 - Opens: `https://wallet-backend.apps.eudiw.gov.de/v1/status-lists`
+- Common paths: `Not checked: read the program rules and do it by hand`
 
 ## `https://wallet-backend.apps.eudiw.gov.de/v1/rwsca`
 
@@ -28,6 +30,7 @@ Program: https://hackerone.com/common_codes
 - Noticed by the tracker: 2027-01-02T19:07:06+00:00
 - Status: `404`
 - Opens: `https://wallet-backend.apps.eudiw.gov.de/v1/rwsca`
+- Common paths: `Not checked: read the program rules and do it by hand`
 
 ## `https://wallet-backend.apps.eudiw.gov.de/v1/pns`
 
@@ -36,6 +39,7 @@ Program: https://hackerone.com/common_codes
 - Noticed by the tracker: 2027-01-02T19:07:02+00:00
 - Status: `404`
 - Opens: `https://wallet-backend.apps.eudiw.gov.de/v1/pns`
+- Common paths: `Not checked: read the program rules and do it by hand`
 
 ## `https://wallet-backend.apps.eudiw.gov.de/v1/mdvm`
 
@@ -44,3 +48,4 @@ Program: https://hackerone.com/common_codes
 - Noticed by the tracker: 2027-01-02T19:06:58+00:00
 - Status: `404`
 - Opens: `https://wallet-backend.apps.eudiw.gov.de/v1/mdvm`
+- Common paths: `Not checked: read the program rules and do it by hand`

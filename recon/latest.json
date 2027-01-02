@@ -4,7 +4,7 @@
   {
    "first_seen": "2027-01-02T19:07:15+00:00",
    "first_listed": null,
-   "updated": "2027-01-02T19:07:15+00:00",
+   "updated": "2027-01-02T19:07:53+00:00",
    "program": "d-you App & German EUDI Wallet Ecosystem",
    "platform": "HackerOne",
    "asset": "https://wallet-backend.apps.eudiw.gov.de/v1/wpb",
@@ -17,7 +17,7 @@
   {
    "first_seen": "2027-01-02T19:07:11+00:00",
    "first_listed": null,
-   "updated": "2027-01-02T19:07:11+00:00",
+   "updated": "2027-01-02T19:07:46+00:00",
    "program": "d-you App & German EUDI Wallet Ecosystem",
    "platform": "HackerOne",
    "asset": "https://wallet-backend.apps.eudiw.gov.de/v1/status-lists",
@@ -30,7 +30,7 @@
   {
    "first_seen": "2027-01-02T19:07:06+00:00",
    "first_listed": null,
-   "updated": "2027-01-02T19:07:06+00:00",
+   "updated": "2027-01-02T19:07:39+00:00",
    "program": "d-you App & German EUDI Wallet Ecosystem",
    "platform": "HackerOne",
    "asset": "https://wallet-backend.apps.eudiw.gov.de/v1/rwsca",
@@ -43,7 +43,7 @@
   {
    "first_seen": "2027-01-02T19:07:02+00:00",
    "first_listed": null,
-   "updated": "2027-01-02T19:07:02+00:00",
+   "updated": "2027-01-02T19:07:31+00:00",
    "program": "d-you App & German EUDI Wallet Ecosystem",
    "platform": "HackerOne",
    "asset": "https://wallet-backend.apps.eudiw.gov.de/v1/pns",
@@ -56,7 +56,7 @@
   {
    "first_seen": "2027-01-02T19:06:58+00:00",
    "first_listed": null,
-   "updated": "2027-01-02T19:06:58+00:00",
+   "updated": "2027-01-02T19:07:24+00:00",
    "program": "d-you App & German EUDI Wallet Ecosystem",
    "platform": "HackerOne",
    "asset": "https://wallet-backend.apps.eudiw.gov.de/v1/mdvm",
